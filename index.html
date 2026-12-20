@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NexoTools — Hub de Herramientas Web Gratuitas, Calculadoras y Retos</title>
+    <meta
+      name="description"
+      content="NexoTools reúne calculadoras financieras, micro-herramientas 100% privadas en tu navegador, test viral de lógica, directorio de recursos gratuitos y reto diario."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="NexoTools" />
+    <meta property="og:title" content="NexoTools — Hub de Herramientas Web Gratuitas" />
+    <meta
+      property="og:description"
+      content="Calculadoras financieras, compresor de imágenes, generador QR, test de lógica viral, directorio curado y reto diario. 100% gratis y sin registro."
+    />
+    <meta property="og:url" content="https://nexotools.app/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="NexoTools — Hub de Herramientas Web Gratuitas" />
+    <meta
+      name="twitter:description"
+      content="Calculadoras, utilidades privadas 100% cliente, test de lógica y reto diario."
+    />
+    <link rel="canonical" href="https://nexotools.app/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('nexotools_theme');
+          var theme = saved
+            ? JSON.parse(saved)
+            : window.matchMedia('(prefers-color-scheme: dark)').matches
+              ? 'dark'
+              : 'light';
+          if (theme === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
